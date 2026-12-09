@@ -59,6 +59,7 @@ for root, dirs, files in os.walk(folder):
 
         docs.append({
             "title": f,
+            "path": os.path.relpath(path, folder),
             "url": os.path.relpath(path, folder),
             "content": safe_content
         })
@@ -69,8 +70,8 @@ with open(output_file, "w", encoding="utf-8") as out:
     out.write("var docs = [\n")
     for i, d in enumerate(docs):
         comma = "," if i < len(docs)-1 else ""
-        out.write("  {title:\"%s\", url:\"%s\", content:\"%s\"}%s\n" %
-                  (d["title"], d["url"], d["content"], comma))
+        out.write("  {title:\"%s\", path:\"%s\", url:\"%s\", content:\"%s\"}%s\n" %
+                  (d["title"], d["path"], d["url"], d["content"], comma))
     out.write("];\n")
 
 print("Fichier docs.js généré avec succès !")
