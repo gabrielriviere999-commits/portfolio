@@ -301,16 +301,17 @@ function openMenuPopup() {
   openPopupMenu(container);
 }
 window.popupMenuHTML =
+    '<ul>' +
+    '<li><a href="../search.html">Rechercher partout</a></li>' +
+    '</ul>' +
     'Portfolio' +
     '<ul>' +
-    '<li><a href="../portfolio/search.html">Rechercher</a></li>' +
     '<li><a href="../portfolio/arbo.html">Arborescence</a></li>' +
     '<li><a href="https://github.com/gabrielriviere999-commits/portfolio">Dépôt GitHub</a></li>' +
     '<li><a href="https://codeload.github.com/gabrielriviere999-commits/portfolio/zip/refs/heads/main" download>Télécharger dépôt</a></li>' +
     '</ul>' +
     'Outils' +
     '<ul>' +
-    '<li><a href="../outils/search.html" style="color:#f44;">Rechercher</a></li>' +
     '<li><a href="../outils/arbo.html" style="color:#f44;">Arborescence</a></li>' +
     '<ul><li><a href="../ocr/arbo.html" style="color:#f44;">Arborescence ocr</a></li></ul>' +
     '<li><a href="https://github.com/gabrielriviere999-commits/outils" style="color:#f44;">Dépôt GitHub</a></li>' +
