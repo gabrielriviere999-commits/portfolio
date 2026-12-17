@@ -320,6 +320,12 @@ window.popupMenuHTML =
     '<ul><li><a href="https://codeload.github.com/gabrielriviere999-commits/ocr/zip/refs/heads/main" style="color:#f44;" download>Télécharger dépôt ocr</a></li></ul>' +
     '<ul><li><a href="https://codeload.github.com/gabrielriviere999-commits/photos360/zip/refs/heads/main" style="color:#f44;" download>Télécharger dépôt photos360</a></li></ul>' +
     '</ul>' +
+    'Linux' +
+    '<ul>' +
+    '<li><a href="../android/arbo.html" style="color:#0f0;">Arborescence</a></li>' +
+    '<li><a href="https://github.com/gabrielriviere999-commits/android" style="color:#0f0;">Dépôt GitHub</a></li>' +
+    '<li><a href="https://codeload.github.com/gabrielriviere999-commits/linux/zip/refs/heads/main" style="color:#0f0;" download>Télécharger dépôt</a></li>' +
+    '</ul>' +
     'Android' +
     '<ul>' +
     '<li><a href="../android/arbo.html" style="color:#9c0;">Arborescence</a></li>' +
