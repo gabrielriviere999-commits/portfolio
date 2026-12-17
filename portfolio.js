@@ -322,8 +322,8 @@ window.popupMenuHTML =
     '</ul>' +
     'Linux' +
     '<ul>' +
-    '<li><a href="../android/arbo.html" style="color:#0f0;">Arborescence</a></li>' +
-    '<li><a href="https://github.com/gabrielriviere999-commits/android" style="color:#0f0;">Dépôt GitHub</a></li>' +
+    '<li><a href="../linux/arbo.html" style="color:#0f0;">Arborescence</a></li>' +
+    '<li><a href="https://github.com/gabrielriviere999-commits/linux" style="color:#0f0;">Dépôt GitHub</a></li>' +
     '<li><a href="https://codeload.github.com/gabrielriviere999-commits/linux/zip/refs/heads/main" style="color:#0f0;" download>Télécharger dépôt</a></li>' +
     '</ul>' +
     'Android' +
