@@ -18,8 +18,7 @@ var slideIndex = {
   "haproxy": 0,
   "glpi": 0,
   "stage-bts2": 0,
-  "linux": 0,
-  "android": 0
+  "linux": 0
 };
 function plusSlides(n, group) {
   slideIndex[group] = slideIndex[group] + n;
