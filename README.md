@@ -22,7 +22,7 @@ Portfolio/
 │   └── Documentations du stage de BTS2
 └── Astuces/
     ├── Lien pour soutenir le site via PayPal
-    ├── Documentations et scripts pour s'initier à Linux
+    ├── Documentations et scripts pour Linux
     ├── Applications pour Android
     └── Outils ← (HTML, CSS, JS)
 ```
